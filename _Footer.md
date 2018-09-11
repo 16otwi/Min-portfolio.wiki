@@ -1,0 +1,1 @@
+All rights reverved Otto M. Widén 
